@@ -1,0 +1,35 @@
+Démystifier « LINUX »
+================================
+
+### Comprendre les bases
+
+En 1991, l’étudiant finlandais Linus Torvalds entreprend le développement d’un noyau de système d’exploitation qui prendra le nom de « noyau Linux ». Ce noyau constitue le cœur commun à des centaines de variantes appelées distributions, chacune spécialisée selon l’usage recherché : gestion de serveurs, infrastructures d’entreprise, développement logiciel, sécurité réseau, bureautique, DAO/CAO, musique, jeux, etc. Une distribution Linux regroupe l’ensemble des logiciels nécessaires autour de ce noyau : installateur, environnement de bureau, dépôts applicatifs, documentation et outils de configuration. Chaque site officiel fournit les images ISO ainsi que des guides d’installation et d’utilisation. Pour obtenir un panorama rapide d’une quinzaine de distributions populaires, consulter https://www.malekal.com/meilleurs-distributions-linux-choisir/.
+
+### Environnements de bureau et ergonomie
+
+Les distributions GNU/Linux sont plus configurables que les systèmes propriétaires : elles dissocient le gestionnaire de fenêtres, l’environnement graphique et le gestionnaire de fichiers, ce qui permet de les combiner ou de les remplacer selon ses besoins. Elles sont livrées avec un ensemble d’applications opérationnelles immédiatement après l’installation, limitant les réglages à effectuer. Le choix de l’interface (environnement de bureau) détermine l’apparence de l’écran d’accueil, les applications par défaut et le style d’usage, du plus minimaliste au plus complet. Xfce, GNOME, KDE, Cinnamon et MATE comptent parmi les plus répandus – la page https://fr.wikipedia.org/wiki/Environnement_de_bureau#Environnement_de_bureau_propriétaire en dresse un portrait détaillé. GNOME privilégie une interface uniformisée et simplifiée, quitte à réduire la personnalisation. KDE Plasma mise au contraire sur un contrôle très fin de l’apparence et des comportements. Cinnamon, MATE ou Xfce reprennent une ergonomie proche de Windows 7 avec un menu en deux niveaux. Xfce est souvent préféré pour les stations où l’utilisateur se concentre sur les applications (ex. Ubuntu Studio) et n’attache qu’une importance relative au bureau lui-même.
+
+### Applications disponibles
+
+De nombreuses applications sont de qualité professionnelle, généralement gratuites, même si certaines offres commerciales ciblent les entreprises pour financer développement et support. La liste officielle des logiciels libres maintenue par la Free Software Foundation se trouve sur https://www.gnu.org/software/software.html. Beaucoup d’applications sont communes avec MS-Windows ou macOS (Firefox, LibreOffice, Inkscape, KiCad, GIMP, Steam). Lorsqu’une référence n’existe pas, plusieurs équivalents Linux sont disponibles avec chacun leurs spécificités en termes de fonctionnalités ou de compatibilité. Le tableau https://lea-linux.org/documentations/Tableau_d'équivalence_de_logiciels_Windows_Linux aide à choisir l’alternative la plus adaptée.
+
+### Tester sans installation
+
+Il est possible d’essayer Linux sans toucher au disque interne : il suffit de télécharger l’image ISO d’une distribution, de la transférer sur une clé USB 3.0 (32 Go minimum recommandés) ou sur un disque externe, puis de configurer le BIOS/UEFI du PC pour démarrer sur ce support. Le mode persistant permet d’enregistrer réglages, fichiers personnels et applications supplémentaires directement sur la clé ; au prochain démarrage, l’environnement se relancera tel qu’il avait été laissé, au prix d’une vitesse légèrement réduite et d’une consommation RAM plus importante. Plusieurs outils facilitent la création d’une clé amorçable : Ventoy, Rufus, Yumi, Unetbootin… voir le comparatif détaillé sur https://www.justgeek.fr/outils-pour-creer-une-cle-usb-bootable-39684/.
+
+### Mises à jour et gestion des paquets
+
+Les distributions se distinguent par leur rythme de publication. Les versions à diffusion continue (« rolling release »), comme Arch Linux, publient en permanence des paquets récents, ce qui garantit l’accès rapide aux nouveautés au-delà des simples correctifs. Les versions dites LTS (Long Term Support), comme Debian stable ou Ubuntu LTS, privilégient une base stabilisée maintenue pendant cinq à sept ans. Les mises à jour s’appuient sur un gestionnaire de paquets. Un paquet est une archive compressée contenant les fichiers à installer, leurs dépendances, les scripts de configuration et l’architecture visée (x86, x86_64, ARM, etc.). Sur les distributions Debian et dérivées, l’outil `apt` permet d’installer ou de mettre à jour un logiciel via une simple commande dès lors que les dépôts sont configurés. Ces dépôts (repositories) stockent l’ensemble des paquets validés par la communauté et se différencient par leurs priorités : certains favorisent la stabilité, d’autres la sécurité ou l’inclusion de pilotes propriétaires.
+
+### Philosophie du logiciel libre
+
+Au-delà de la technique, la philosophie du logiciel libre demeure un pilier. Un logiciel est dit « libre » lorsque l’utilisateur bénéficie des quatre libertés fondamentales : exécuter le programme sans restriction, en étudier et modifier le code source, redistribuer des copies exactes, partager des versions modifiées. Le projet GNU et les communautés du libre défendent ces libertés au nom d’une informatique respectueuse de ses utilisateurs. Le terme « libre » ne renvoie pas au prix, mais bien à la liberté. Ressources officielles : https://www.gnu.org/.
+
+### Logiciel libre et open source
+
+Les termes « logiciel libre » et « open source » recouvrent presque le même périmètre, mais s’appuient sur des valeurs distinctes. Le mouvement du libre porte un message politique et éthique, alors que l’open source met en avant les avantages pratiques (qualité, collaboration, rapidité d’innovation) sans se positionner sur la question des libertés. Un logiciel open source met son code à disposition, autorise la modification et la redistribution selon les conditions de la licence. La définition officielle de l’Open Source Initiative (https://opensource.org/osd) détaille les critères à respecter. Toutefois, toutes les licences open source ne garantissent pas autant de libertés que le libre : certaines imposent des restrictions trop fortes (cas d’Open Watcom, qui interdit de conserver une version modifiée pour un usage privé), d’autres ajoutent des contraintes liées à des marques déposées (discussion autour du compilateur Rust). La plupart des articles de l’OSD portent sur les conditions de licence et non sur les usages concrets permis à l’utilisateur.
+
+### Différences pratiques
+
+Dans la vie quotidienne, les logiciels libres sont presque toujours open source, mais l’inverse n’est pas systématique. Les distinctions proviennent principalement des licences : certaines, pourtant qualifiées d’open source, n’autorisent pas toutes les libertés fondamentales ou limitent la redistribution commerciale. Connaître ces nuances aide à évaluer le degré de liberté réellement accordé avant de choisir une distribution, une application ou un outil de développement.
+
